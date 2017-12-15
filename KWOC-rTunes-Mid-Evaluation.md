@@ -13,8 +13,9 @@ I wanted to contribute to open source projects and found this **rTunes** interes
 * [Dead links in the list of Albums](https://github.com/jajodiaraghav/rTunes/issues/29)
 
 # Things I want to work on
-* Handle the authentication by using the tokens provided by the last.fm api.
-* Improve the UI design and provide support for multiple themes.
-* Allow user to add tracks to favorites list.
-* Show the tracks which are loved by the user.
-* Add album chart for a user profile
+* [16-12-2017 to 18-12-2017] Improve the UI design and provide support for multiple themes.
+* [20-12-2017 to 23-12-2017] Handle the authentication by using the tokens provided by the last.fm api.
+* [24-12-2017 to 26-12-2017] Allow user to add tracks to favorites list.
+* [26-12-2017 to 26-12-2017] Show the tracks which are loved by the user.
+* [27-12-2017 to 28-12-2017] Display the artists which the user mostly listen to
+* [29-12-2017 to 30-12-2017] Add weekly album,artists chart for a user profile.
